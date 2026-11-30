@@ -224,8 +224,8 @@ preds = torch.argmax(output, dim=-1).squeeze().cpu().numpy()
 true = y_test[i].numpy()
 
 # Printing user details (Fill in your own information)
-print('Name: BALAJI J')
-print('Register Number: 212224040042\n')
+print('Name: Deivaraja R')
+print('Register Number: 212224240031\n')
 
 # Print header for the output table
 print("{:<15} {:<10} {}".format("Word", "True", "Pred"))
@@ -247,8 +247,8 @@ for w_id, true_tag, pred_tag in zip(X_test[i], y_test[i], preds):
 ## OUTPUT
 
 ### Loss Vs Epoch Plot
+<img width="923" height="738" alt="image" src="https://github.com/user-attachments/assets/c0bde741-c50d-42b1-aca2-4d5538d915f1" />
 
-![image](https://github.com/user-attachments/assets/2d662603-2fd4-4303-a512-b06b155a274b)
 
 ### Sample Text Prediction
 <img width="467" height="662" alt="image" src="https://github.com/user-attachments/assets/35298f7d-8c24-45d3-a901-688ea2a4f71c" />
