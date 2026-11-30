@@ -251,8 +251,8 @@ for w_id, true_tag, pred_tag in zip(X_test[i], y_test[i], preds):
 ![image](https://github.com/user-attachments/assets/2d662603-2fd4-4303-a512-b06b155a274b)
 
 ### Sample Text Prediction
+<img width="467" height="662" alt="image" src="https://github.com/user-attachments/assets/35298f7d-8c24-45d3-a901-688ea2a4f71c" />
 
-![image](https://github.com/user-attachments/assets/7a27684d-b55c-4de7-a684-e221972d7657)
 
 ## RESULT
 
