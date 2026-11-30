@@ -251,7 +251,8 @@ for w_id, true_tag, pred_tag in zip(X_test[i], y_test[i], preds):
 
 
 ### Sample Text Prediction
-<img width="467" height="662" alt="image" src="https://github.com/user-attachments/assets/35298f7d-8c24-45d3-a901-688ea2a4f71c" />
+<img width="565" height="765" alt="image" src="https://github.com/user-attachments/assets/b9f361f8-6c9e-46ec-8129-3373f5af96b0" />
+
 
 
 ## RESULT
