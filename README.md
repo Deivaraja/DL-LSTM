@@ -29,9 +29,9 @@ Evaluate model accuracy, plot loss curves, and visualize predictions on a sample
 
 ## PROGRAM
 
-### Name: Bristo AK
+### Name: Deivaraja R
 
-### Register Number: 212225230037
+### Register Number: 212224240031
 
 ```
 import pandas as pd
